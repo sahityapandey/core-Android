@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AndroidBasic" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+   <item name="colorPrimary">@color/olive</item>
+    </style>
+      <!--Create themes for tittle text-->
+    <style name="Tittle_text" parent="Widget.AppCompat.TextView">
+        <item name="android:textColor">@color/Tittle</item>
+        <item name="android:fontFamily">cursive</item>
+        <item name="android:textSize">@dimen/tittle</item>
+    </style>
+    <style name="Theme.AndroidBasic" parent="Base.Theme.AndroidBasic" />
+</resources>
